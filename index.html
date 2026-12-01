@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7eee6">
+  <title>یه یادداشت کوچولو درباره من ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <main class="page">
+    <div class="decoration flower flower-one">✿</div>
+    <div class="decoration flower flower-two">✧</div>
+    <div class="decoration flower flower-three">♡</div>
+
+    <section class="main-card">
+
+      <div class="top-label">یک گوشه کوچولو از دنیای من</div>
+
+      <div class="ribbon">୨୧</div>
+
+      <h1>از نگاه تو،<br>من چطورم؟</h1>
+
+      <p class="intro">
+        آدم‌ها هر کدوم ما رو از زاویه متفاوتی می‌بینن...
+        <br>
+        دوست دارم بدونم تو من رو چطور می‌بینی ♡
+      </p>
+
+      <div class="separator">
+        <span>✧</span>
+      </div>
+
+      <form id="noteForm">
+
+        <label for="note">
+          اگه بخوای شخصیت من رو توصیف کنی...
+        </label>
+
+        <p class="hint">
+          چه برداشتی از من داری؟ چه ویژگی‌هایی توجّهت رو جلب کرده؟
+          هر چیزی که دوست داری بنویس.
+        </p>
+
+        <textarea
+          id="note"
+          maxlength="500"
+          minlength="1"
+          placeholder="اینجا برام بنویس... ♡"
+          required
+        ></textarea>
+
+        <div class="counter">
+          <span id="count">۰</span>
+          <span>از ۵۰۰ کاراکتر</span>
+        </div>
+
+        <div class="honeypot" aria-hidden="true">
+          <label for="website">وب‌سایت</label>
+          <input id="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" id="sendBtn">
+          ثبت یادداشت من ♡
+        </button>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      </form>
+
+      <div class="bottom-note">
+        ممنون که بخشی از این دنیای کوچولویی 𐙚
+      </div>
+
+      <div class="bottom-decoration">♡ ✧ ♡</div>
+
+    </section>
+
+    <footer>
+      ساخته شده با کمی عشق و کلی روبان 🎀
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

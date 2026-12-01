@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دفترچه یادداشت‌های من ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<main class="page">
+  <section class="main-card">
+
+    <div class="ribbon">୨୧</div>
+
+    <h1>دفترچه یادداشت‌های من</h1>
+
+    <p class="intro">
+      اینجا می‌تونی تمام یادداشت‌هایی که برات فرستادن بخونی ♡
+    </p>
+
+    <div class="separator"><span>✧</span></div>
+
+    <section id="loginSection">
+      <h2>ورود به دفترچه</h2>
+
+      <form id="loginForm">
+        <label for="email">ایمیل مدیر</label>
+        <input class="admin-input" id="email" type="email"
+          placeholder="ایمیل خودت" required>
+
+        <label for="password">رمز عبور</label>
+        <input class="admin-input" id="password" type="password"
+          placeholder="رمز عبور" required>
+
+        <button type="submit" id="loginBtn">ورود ♡</button>
+      </form>
+    </section>
+
+    <p id="adminStatus" class="status" role="status" aria-live="polite"></p>
+
+    <section id="notesSection" hidden>
+      <div class="admin-heading">
+        <h2>یادداشت‌های دریافتی ♡</h2>
+        <button type="button" id="logoutBtn" class="secondary-btn">
+          خروج
+        </button>
+      </div>
+
+      <p id="notesCount" class="hint"></p>
+
+      <div id="notesList"></div>
+    </section>
+
+    <div class="bottom-note">این دفترچه فقط برای توئه 𐙚</div>
+  </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
